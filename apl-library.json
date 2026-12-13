@@ -1,0 +1,20 @@
+{
+  "name": "large_image_source_multi",
+  "package": "large-image-source-multi",
+  "version": "1.0.0",
+  "title": "مكتبة large_image_source_multi للغة APL",
+  "description": "مكتبة large_image_source_multi للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_multi.",
+  "entry": "large_image_source_multi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "large-image-source-multi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "large_image_source_multi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_multi"
+}
